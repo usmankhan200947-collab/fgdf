@@ -1,0 +1,20 @@
+{
+  "advertisement": {
+    "minimumDelayBetweenInterstitial": 240,
+    "interstitial": {
+      "preloadOnStart": "ON"
+    },
+    "rewarded": {
+      "disable": true
+    },
+    "banner": {
+      "disable": true
+    },
+    "initialInterstitialDelay": 240
+  },
+  "device": {
+    "supportedOrientations": [
+      "landscape"
+    ]
+  }
+}
